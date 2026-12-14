@@ -1,0 +1,718 @@
+{
+  "total_rows": 416809,
+  "imbalance_ratio_max_to_min": 9.42,
+  "class_distribution": [
+    {
+      "label": 0,
+      "emotion": "sadness",
+      "count": 121187,
+      "percentage": 29.0749
+    },
+    {
+      "label": 1,
+      "emotion": "joy",
+      "count": 141067,
+      "percentage": 33.8445
+    },
+    {
+      "label": 2,
+      "emotion": "love",
+      "count": 34554,
+      "percentage": 8.2901
+    },
+    {
+      "label": 3,
+      "emotion": "anger",
+      "count": 57317,
+      "percentage": 13.7514
+    },
+    {
+      "label": 4,
+      "emotion": "fear",
+      "count": 47712,
+      "percentage": 11.447
+    },
+    {
+      "label": 5,
+      "emotion": "surprise",
+      "count": 14972,
+      "percentage": 3.5921
+    }
+  ],
+  "length_stats_per_emotion": [
+    {
+      "emotion": "sadness",
+      "count": 121187,
+      "word_mean": 18.49,
+      "word_median": 16.0,
+      "word_p95": 40.0,
+      "word_max": 101,
+      "char_mean": 93.13,
+      "char_median": 81.0
+    },
+    {
+      "emotion": "joy",
+      "count": 141067,
+      "word_mean": 19.54,
+      "word_median": 17.0,
+      "word_p95": 41.0,
+      "word_max": 94,
+      "char_mean": 98.75,
+      "char_median": 88.0
+    },
+    {
+      "emotion": "love",
+      "count": 34554,
+      "word_mean": 20.82,
+      "word_median": 19.0,
+      "word_p95": 43.0,
+      "word_max": 71,
+      "char_mean": 104.69,
+      "char_median": 94.0
+    },
+    {
+      "emotion": "anger",
+      "count": 57317,
+      "word_mean": 19.03,
+      "word_median": 17.0,
+      "word_p95": 41.0,
+      "word_max": 178,
+      "char_mean": 96.02,
+      "char_median": 84.0
+    },
+    {
+      "emotion": "fear",
+      "count": 47712,
+      "word_mean": 18.96,
+      "word_median": 17.0,
+      "word_p95": 41.0,
+      "word_max": 79,
+      "char_mean": 96.69,
+      "char_median": 85.0
+    },
+    {
+      "emotion": "surprise",
+      "count": 14972,
+      "word_mean": 19.74,
+      "word_median": 18.0,
+      "word_p95": 41.0,
+      "word_max": 66,
+      "char_mean": 99.69,
+      "char_median": 89.0
+    }
+  ],
+  "top_ngrams_per_emotion": {
+    "sadness": {
+      "unigrams": [
+        {
+          "term": "feel",
+          "count": 84184
+        },
+        {
+          "term": "feeling",
+          "count": 40849
+        },
+        {
+          "term": "like",
+          "count": 22167
+        },
+        {
+          "term": "im",
+          "count": 17631
+        },
+        {
+          "term": "just",
+          "count": 11774
+        },
+        {
+          "term": "really",
+          "count": 7533
+        },
+        {
+          "term": "know",
+          "count": 7183
+        },
+        {
+          "term": "time",
+          "count": 6133
+        },
+        {
+          "term": "little",
+          "count": 5719
+        },
+        {
+          "term": "ive",
+          "count": 5172
+        },
+        {
+          "term": "people",
+          "count": 4747
+        },
+        {
+          "term": "want",
+          "count": 4587
+        }
+      ],
+      "bigrams": [
+        {
+          "term": "feel like",
+          "count": 13158
+        },
+        {
+          "term": "im feeling",
+          "count": 5776
+        },
+        {
+          "term": "just feel",
+          "count": 2214
+        },
+        {
+          "term": "feeling little",
+          "count": 1885
+        },
+        {
+          "term": "like im",
+          "count": 1826
+        },
+        {
+          "term": "feeling like",
+          "count": 1619
+        },
+        {
+          "term": "feel little",
+          "count": 1530
+        },
+        {
+          "term": "feeling bit",
+          "count": 1440
+        },
+        {
+          "term": "href http",
+          "count": 1317
+        },
+        {
+          "term": "feel really",
+          "count": 1310
+        },
+        {
+          "term": "feeling pretty",
+          "count": 1256
+        },
+        {
+          "term": "make feel",
+          "count": 1191
+        }
+      ]
+    },
+    "joy": {
+      "unigrams": [
+        {
+          "term": "feel",
+          "count": 102709
+        },
+        {
+          "term": "feeling",
+          "count": 40953
+        },
+        {
+          "term": "like",
+          "count": 25245
+        },
+        {
+          "term": "im",
+          "count": 20445
+        },
+        {
+          "term": "just",
+          "count": 11078
+        },
+        {
+          "term": "really",
+          "count": 8506
+        },
+        {
+          "term": "time",
+          "count": 7323
+        },
+        {
+          "term": "know",
+          "count": 7159
+        },
+        {
+          "term": "people",
+          "count": 5794
+        },
+        {
+          "term": "want",
+          "count": 5435
+        },
+        {
+          "term": "make",
+          "count": 5363
+        },
+        {
+          "term": "love",
+          "count": 5350
+        }
+      ],
+      "bigrams": [
+        {
+          "term": "feel like",
+          "count": 15746
+        },
+        {
+          "term": "im feeling",
+          "count": 7993
+        },
+        {
+          "term": "href http",
+          "count": 1932
+        },
+        {
+          "term": "make feel",
+          "count": 1749
+        },
+        {
+          "term": "feeling pretty",
+          "count": 1590
+        },
+        {
+          "term": "makes feel",
+          "count": 1481
+        },
+        {
+          "term": "like im",
+          "count": 1387
+        },
+        {
+          "term": "feeling like",
+          "count": 1346
+        },
+        {
+          "term": "just feel",
+          "count": 1312
+        },
+        {
+          "term": "feel pretty",
+          "count": 1294
+        },
+        {
+          "term": "feel really",
+          "count": 1254
+        },
+        {
+          "term": "don feel",
+          "count": 1210
+        }
+      ]
+    },
+    "love": {
+      "unigrams": [
+        {
+          "term": "feel",
+          "count": 24463
+        },
+        {
+          "term": "feeling",
+          "count": 10303
+        },
+        {
+          "term": "like",
+          "count": 7558
+        },
+        {
+          "term": "im",
+          "count": 4775
+        },
+        {
+          "term": "just",
+          "count": 2891
+        },
+        {
+          "term": "love",
+          "count": 2365
+        },
+        {
+          "term": "really",
+          "count": 2247
+        },
+        {
+          "term": "know",
+          "count": 2077
+        },
+        {
+          "term": "people",
+          "count": 1705
+        },
+        {
+          "term": "time",
+          "count": 1690
+        },
+        {
+          "term": "loved",
+          "count": 1667
+        },
+        {
+          "term": "loving",
+          "count": 1634
+        }
+      ],
+      "bigrams": [
+        {
+          "term": "feel like",
+          "count": 4640
+        },
+        {
+          "term": "im feeling",
+          "count": 1858
+        },
+        {
+          "term": "feel blessed",
+          "count": 863
+        },
+        {
+          "term": "feel passionate",
+          "count": 824
+        },
+        {
+          "term": "feel loved",
+          "count": 756
+        },
+        {
+          "term": "feel sympathetic",
+          "count": 719
+        },
+        {
+          "term": "feeling generous",
+          "count": 717
+        },
+        {
+          "term": "feel accepted",
+          "count": 611
+        },
+        {
+          "term": "feel gentle",
+          "count": 590
+        },
+        {
+          "term": "feeling nostalgic",
+          "count": 491
+        },
+        {
+          "term": "feel longing",
+          "count": 449
+        },
+        {
+          "term": "feel tender",
+          "count": 425
+        }
+      ]
+    },
+    "anger": {
+      "unigrams": [
+        {
+          "term": "feel",
+          "count": 37717
+        },
+        {
+          "term": "feeling",
+          "count": 19236
+        },
+        {
+          "term": "like",
+          "count": 10367
+        },
+        {
+          "term": "im",
+          "count": 9298
+        },
+        {
+          "term": "just",
+          "count": 5768
+        },
+        {
+          "term": "really",
+          "count": 3771
+        },
+        {
+          "term": "know",
+          "count": 3399
+        },
+        {
+          "term": "people",
+          "count": 3074
+        },
+        {
+          "term": "time",
+          "count": 2937
+        },
+        {
+          "term": "little",
+          "count": 2826
+        },
+        {
+          "term": "want",
+          "count": 2535
+        },
+        {
+          "term": "angry",
+          "count": 2273
+        }
+      ],
+      "bigrams": [
+        {
+          "term": "feel like",
+          "count": 6297
+        },
+        {
+          "term": "im feeling",
+          "count": 3522
+        },
+        {
+          "term": "feeling little",
+          "count": 944
+        },
+        {
+          "term": "just feel",
+          "count": 928
+        },
+        {
+          "term": "feel disgusted",
+          "count": 779
+        },
+        {
+          "term": "feel wronged",
+          "count": 714
+        },
+        {
+          "term": "feel little",
+          "count": 713
+        },
+        {
+          "term": "like im",
+          "count": 709
+        },
+        {
+          "term": "feel insulted",
+          "count": 708
+        },
+        {
+          "term": "feel angry",
+          "count": 684
+        },
+        {
+          "term": "feeling bit",
+          "count": 684
+        },
+        {
+          "term": "feel offended",
+          "count": 675
+        }
+      ]
+    },
+    "fear": {
+      "unigrams": [
+        {
+          "term": "feel",
+          "count": 30913
+        },
+        {
+          "term": "feeling",
+          "count": 17673
+        },
+        {
+          "term": "im",
+          "count": 7550
+        },
+        {
+          "term": "like",
+          "count": 6260
+        },
+        {
+          "term": "just",
+          "count": 3945
+        },
+        {
+          "term": "little",
+          "count": 3518
+        },
+        {
+          "term": "know",
+          "count": 3040
+        },
+        {
+          "term": "really",
+          "count": 2800
+        },
+        {
+          "term": "bit",
+          "count": 2424
+        },
+        {
+          "term": "time",
+          "count": 2418
+        },
+        {
+          "term": "people",
+          "count": 2104
+        },
+        {
+          "term": "think",
+          "count": 2003
+        }
+      ],
+      "bigrams": [
+        {
+          "term": "feel like",
+          "count": 2992
+        },
+        {
+          "term": "im feeling",
+          "count": 2852
+        },
+        {
+          "term": "feeling little",
+          "count": 1321
+        },
+        {
+          "term": "feel little",
+          "count": 1072
+        },
+        {
+          "term": "feel pressured",
+          "count": 918
+        },
+        {
+          "term": "feeling bit",
+          "count": 864
+        },
+        {
+          "term": "feel uncomfortable",
+          "count": 786
+        },
+        {
+          "term": "feel bit",
+          "count": 773
+        },
+        {
+          "term": "feel threatened",
+          "count": 760
+        },
+        {
+          "term": "feel reluctant",
+          "count": 723
+        },
+        {
+          "term": "feel helpless",
+          "count": 691
+        },
+        {
+          "term": "feel insecure",
+          "count": 660
+        }
+      ]
+    },
+    "surprise": {
+      "unigrams": [
+        {
+          "term": "feel",
+          "count": 9953
+        },
+        {
+          "term": "feeling",
+          "count": 5171
+        },
+        {
+          "term": "like",
+          "count": 2375
+        },
+        {
+          "term": "im",
+          "count": 1963
+        },
+        {
+          "term": "just",
+          "count": 1486
+        },
+        {
+          "term": "amazed",
+          "count": 1415
+        },
+        {
+          "term": "impressed",
+          "count": 1414
+        },
+        {
+          "term": "weird",
+          "count": 1413
+        },
+        {
+          "term": "strange",
+          "count": 1400
+        },
+        {
+          "term": "overwhelmed",
+          "count": 1391
+        },
+        {
+          "term": "surprised",
+          "count": 1389
+        },
+        {
+          "term": "amazing",
+          "count": 1370
+        }
+      ],
+      "bigrams": [
+        {
+          "term": "feel like",
+          "count": 1297
+        },
+        {
+          "term": "im feeling",
+          "count": 646
+        },
+        {
+          "term": "feel amazed",
+          "count": 619
+        },
+        {
+          "term": "feel weird",
+          "count": 579
+        },
+        {
+          "term": "feel strange",
+          "count": 541
+        },
+        {
+          "term": "feel amazing",
+          "count": 479
+        },
+        {
+          "term": "feeling overwhelmed",
+          "count": 477
+        },
+        {
+          "term": "feel impressed",
+          "count": 458
+        },
+        {
+          "term": "feel overwhelmed",
+          "count": 453
+        },
+        {
+          "term": "feel shocked",
+          "count": 433
+        },
+        {
+          "term": "feel funny",
+          "count": 419
+        },
+        {
+          "term": "feel curious",
+          "count": 411
+        }
+      ]
+    }
+  }
+}
