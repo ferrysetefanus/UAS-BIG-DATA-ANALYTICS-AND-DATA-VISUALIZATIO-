@@ -3,9 +3,10 @@
 venv/
 env/
 
-# Data files (downloaded locally, reproducible via scripts)
+# Data & model binary files (reproducible via scripts)
 data/raw/
 data/processed/
+models/
 *.parquet
 *.csv
 *.arrow
