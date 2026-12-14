@@ -1,0 +1,125 @@
+{
+  "raw_profile": {
+    "noise_stats": {
+      "has_url": 0,
+      "has_mention": 0,
+      "has_hashtag": 0,
+      "has_digits": 0,
+      "has_non_ascii": 0,
+      "has_uppercase": 0
+    },
+    "conflict_analysis": {
+      "conflicting_unique_texts": 22295,
+      "total_rows_in_conflicts": 44650,
+      "top_conflict_pairs": [
+        {
+          "pair": "joy vs love",
+          "count": 10119
+        },
+        {
+          "pair": "fear vs surprise",
+          "count": 3729
+        },
+        {
+          "pair": "sadness vs anger",
+          "count": 2695
+        },
+        {
+          "pair": "anger vs fear",
+          "count": 2214
+        },
+        {
+          "pair": "sadness vs fear",
+          "count": 2138
+        },
+        {
+          "pair": "joy vs surprise",
+          "count": 1286
+        },
+        {
+          "pair": "sadness vs surprise",
+          "count": 114
+        },
+        {
+          "pair": "joy vs anger",
+          "count": 5
+        },
+        {
+          "pair": "joy vs fear",
+          "count": 5
+        },
+        {
+          "pair": "sadness vs joy",
+          "count": 3
+        }
+      ]
+    },
+    "vocabulary_stats": {
+      "total_unique_tokens": 75302,
+      "tokens_freq_ge_5": 22767,
+      "tokens_freq_ge_10": 15332,
+      "tokens_freq_ge_20": 10093
+    }
+  },
+  "cleaning_pipeline": {
+    "raw_rows": 416809,
+    "after_clean_rows": 416809,
+    "exact_duplicates_removed": 686,
+    "conflicting_label_rows_removed": 44596,
+    "final_clean_unique_rows": 371527,
+    "retention_percentage": 89.14
+  },
+  "splits": {
+    "random_state": 42,
+    "train_rows": 297221,
+    "val_rows": 37153,
+    "test_rows": 37153,
+    "train_class_distribution": {
+      "sadness": 92835,
+      "joy": 103491,
+      "love": 19502,
+      "anger": 41862,
+      "fear": 31667,
+      "surprise": 7864
+    },
+    "val_class_distribution": {
+      "sadness": 11604,
+      "joy": 12937,
+      "love": 2438,
+      "anger": 5232,
+      "fear": 3959,
+      "surprise": 983
+    },
+    "test_class_distribution": {
+      "sadness": 11605,
+      "joy": 12936,
+      "love": 2438,
+      "anger": 5233,
+      "fear": 3958,
+      "surprise": 983
+    }
+  },
+  "tfidf_features": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 25000,
+    "min_df": 5,
+    "sublinear_tf": true,
+    "vocab_size": 25000,
+    "X_train_shape": [
+      297221,
+      25000
+    ],
+    "X_val_shape": [
+      37153,
+      25000
+    ],
+    "X_test_shape": [
+      37153,
+      25000
+    ],
+    "X_train_nnz": 7180322
+  }
+}
