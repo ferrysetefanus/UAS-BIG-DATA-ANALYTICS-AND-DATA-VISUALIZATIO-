@@ -1,0 +1,464 @@
+{
+  "top_tfidf_features_linearsvc": {
+    "sadness": [
+      {
+        "feature": "unwelcome",
+        "weight": 7.0857
+      },
+      {
+        "feature": "unimportant",
+        "weight": 7.067
+      },
+      {
+        "feature": "aching",
+        "weight": 7.005
+      },
+      {
+        "feature": "abused",
+        "weight": 6.9883
+      },
+      {
+        "feature": "doomed",
+        "weight": 6.9446
+      },
+      {
+        "feature": "jaded",
+        "weight": 6.9107
+      },
+      {
+        "feature": "devastated",
+        "weight": 6.8009
+      },
+      {
+        "feature": "troubled",
+        "weight": 6.7127
+      },
+      {
+        "feature": "unfortunate",
+        "weight": 6.7063
+      },
+      {
+        "feature": "needy",
+        "weight": 6.6882
+      }
+    ],
+    "joy": [
+      {
+        "feature": "sincere",
+        "weight": 6.9953
+      },
+      {
+        "feature": "resolved",
+        "weight": 6.6772
+      },
+      {
+        "feature": "mellow",
+        "weight": 6.4604
+      },
+      {
+        "feature": "innocent",
+        "weight": 6.4576
+      },
+      {
+        "feature": "triumphant",
+        "weight": 6.3502
+      },
+      {
+        "feature": "respected",
+        "weight": 6.2254
+      },
+      {
+        "feature": "acceptable",
+        "weight": 6.1173
+      },
+      {
+        "feature": "intelligent",
+        "weight": 6.1048
+      },
+      {
+        "feature": "trusting",
+        "weight": 6.0948
+      },
+      {
+        "feature": "vital",
+        "weight": 6.0482
+      }
+    ],
+    "love": [
+      {
+        "feature": "sympathetic",
+        "weight": 10.3177
+      },
+      {
+        "feature": "horny",
+        "weight": 10.2681
+      },
+      {
+        "feature": "tender",
+        "weight": 10.2254
+      },
+      {
+        "feature": "gentle",
+        "weight": 10.0662
+      },
+      {
+        "feature": "naughty",
+        "weight": 9.939
+      },
+      {
+        "feature": "supportive",
+        "weight": 9.8451
+      },
+      {
+        "feature": "delicate",
+        "weight": 9.8364
+      },
+      {
+        "feature": "loyal",
+        "weight": 9.7726
+      },
+      {
+        "feature": "caring",
+        "weight": 9.5539
+      },
+      {
+        "feature": "romantic",
+        "weight": 9.374
+      }
+    ],
+    "anger": [
+      {
+        "feature": "greedy",
+        "weight": 9.2869
+      },
+      {
+        "feature": "wronged",
+        "weight": 9.0982
+      },
+      {
+        "feature": "dangerous",
+        "weight": 9.0358
+      },
+      {
+        "feature": "petty",
+        "weight": 8.8732
+      },
+      {
+        "feature": "dissatisfied",
+        "weight": 8.8166
+      },
+      {
+        "feature": "distracted",
+        "weight": 8.7592
+      },
+      {
+        "feature": "bitchy",
+        "weight": 8.5512
+      },
+      {
+        "feature": "violent",
+        "weight": 8.4795
+      },
+      {
+        "feature": "stubborn",
+        "weight": 8.4511
+      },
+      {
+        "feature": "rude",
+        "weight": 8.4348
+      }
+    ],
+    "fear": [
+      {
+        "feature": "shaken",
+        "weight": 9.5848
+      },
+      {
+        "feature": "frantic",
+        "weight": 9.4567
+      },
+      {
+        "feature": "hesitant",
+        "weight": 9.2421
+      },
+      {
+        "feature": "distressed",
+        "weight": 8.7305
+      },
+      {
+        "feature": "frightened",
+        "weight": 8.6775
+      },
+      {
+        "feature": "apprehensive",
+        "weight": 8.5806
+      },
+      {
+        "feature": "fearful",
+        "weight": 8.5546
+      },
+      {
+        "feature": "vulnerable",
+        "weight": 8.5274
+      },
+      {
+        "feature": "uptight",
+        "weight": 8.4902
+      },
+      {
+        "feature": "intimidated",
+        "weight": 8.4851
+      }
+    ],
+    "surprise": [
+      {
+        "feature": "impressed",
+        "weight": 11.6315
+      },
+      {
+        "feature": "curious",
+        "weight": 10.9569
+      },
+      {
+        "feature": "amazed",
+        "weight": 10.8009
+      },
+      {
+        "feature": "surprised",
+        "weight": 10.4785
+      },
+      {
+        "feature": "dazed",
+        "weight": 10.4546
+      },
+      {
+        "feature": "shocked",
+        "weight": 10.4144
+      },
+      {
+        "feature": "stunned",
+        "weight": 9.7198
+      },
+      {
+        "feature": "funny",
+        "weight": 9.2738
+      },
+      {
+        "feature": "enthralled",
+        "weight": 7.9578
+      },
+      {
+        "feature": "overwhelmed",
+        "weight": 5.442
+      }
+    ]
+  },
+  "error_analysis": {
+    "total_test_samples": 37153,
+    "error_counts": {
+      "logreg_errors": 1247,
+      "linearsvc_errors": 1035,
+      "bilstm_errors": 416,
+      "all_three_wrong": 243,
+      "bilstm_right_tfidf_both_wrong": 643
+    },
+    "top_error_pairs": {
+      "linearsvc": [
+        {
+          "pair": "joy -> sadness",
+          "actual": "joy",
+          "predicted": "sadness",
+          "count": 132
+        },
+        {
+          "pair": "sadness -> joy",
+          "actual": "sadness",
+          "predicted": "joy",
+          "count": 99
+        },
+        {
+          "pair": "sadness -> anger",
+          "actual": "sadness",
+          "predicted": "anger",
+          "count": 97
+        },
+        {
+          "pair": "joy -> love",
+          "actual": "joy",
+          "predicted": "love",
+          "count": 78
+        },
+        {
+          "pair": "joy -> fear",
+          "actual": "joy",
+          "predicted": "fear",
+          "count": 65
+        },
+        {
+          "pair": "joy -> anger",
+          "actual": "joy",
+          "predicted": "anger",
+          "count": 63
+        },
+        {
+          "pair": "sadness -> fear",
+          "actual": "sadness",
+          "predicted": "fear",
+          "count": 56
+        },
+        {
+          "pair": "anger -> sadness",
+          "actual": "anger",
+          "predicted": "sadness",
+          "count": 55
+        }
+      ],
+      "bilstm": [
+        {
+          "pair": "joy -> anger",
+          "actual": "joy",
+          "predicted": "anger",
+          "count": 81
+        },
+        {
+          "pair": "sadness -> anger",
+          "actual": "sadness",
+          "predicted": "anger",
+          "count": 80
+        },
+        {
+          "pair": "fear -> anger",
+          "actual": "fear",
+          "predicted": "anger",
+          "count": 52
+        },
+        {
+          "pair": "fear -> surprise",
+          "actual": "fear",
+          "predicted": "surprise",
+          "count": 26
+        },
+        {
+          "pair": "anger -> sadness",
+          "actual": "anger",
+          "predicted": "sadness",
+          "count": 22
+        },
+        {
+          "pair": "joy -> sadness",
+          "actual": "joy",
+          "predicted": "sadness",
+          "count": 21
+        }
+      ]
+    },
+    "bilstm_sample_errors": [
+      {
+        "text": "i thought that i was going to fail a subject and so i began to study for the final exam",
+        "actual": "joy",
+        "bilstm_pred": "anger",
+        "linearsvc_pred": "fear"
+      },
+      {
+        "text": "while dancing in a restaurant last week",
+        "actual": "joy",
+        "bilstm_pred": "anger",
+        "linearsvc_pred": "anger"
+      },
+      {
+        "text": "the death of a friend",
+        "actual": "sadness",
+        "bilstm_pred": "anger",
+        "linearsvc_pred": "sadness"
+      },
+      {
+        "text": "when my grandmother passed away we had been waiting for it as she had been sick for years",
+        "actual": "sadness",
+        "bilstm_pred": "anger",
+        "linearsvc_pred": "sadness"
+      },
+      {
+        "text": "two guys were fighting murderously and i feared that one of them would be killed",
+        "actual": "fear",
+        "bilstm_pred": "anger",
+        "linearsvc_pred": "fear"
+      },
+      {
+        "text": "when my sister had the still born child",
+        "actual": "fear",
+        "bilstm_pred": "anger",
+        "linearsvc_pred": "anger"
+      },
+      {
+        "text": "i feel overwhelmed by this burdensome weight of desire for relationship",
+        "actual": "fear",
+        "bilstm_pred": "surprise",
+        "linearsvc_pred": "fear"
+      },
+      {
+        "text": "i feel overwhelmed it is when i am thinking way to far ahead",
+        "actual": "fear",
+        "bilstm_pred": "surprise",
+        "linearsvc_pred": "fear"
+      }
+    ],
+    "bilstm_wins_over_tfidf_samples": [
+      {
+        "text": "i was more hesitant about going this time a been there done that feeling but in the end i am glad to be able to help gordon and penelope out and at my age sixty next year it is possible that ill never have another temporary teaching opportunity like this one",
+        "actual": "joy",
+        "logreg_pred": "fear",
+        "linearsvc_pred": "fear"
+      },
+      {
+        "text": "i was totally ashamed but two hours and much aching of arms and shoulders later the job is done and i feel extremely virtuous",
+        "actual": "joy",
+        "logreg_pred": "sadness",
+        "linearsvc_pred": "sadness"
+      },
+      {
+        "text": "i don t feel tt troubled anymore but thankful that i m safe and sound that people i care abt are too",
+        "actual": "sadness",
+        "logreg_pred": "joy",
+        "linearsvc_pred": "joy"
+      },
+      {
+        "text": "i super love restaurants with dim lighting gives it the romantic feeling though i have a super hard time reading the menu",
+        "actual": "joy",
+        "logreg_pred": "love",
+        "linearsvc_pred": "love"
+      },
+      {
+        "text": "i know that if i have something that i am sad about i can speed that process by a few weepy songs or if i am feeling particularly bitchy i can turn it around with something fun",
+        "actual": "anger",
+        "logreg_pred": "sadness",
+        "linearsvc_pred": "sadness"
+      }
+    ]
+  },
+  "big_data_tradeoff": [
+    {
+      "model_name": "Logistic Regression (TF-IDF)",
+      "accuracy_pct": 96.64,
+      "f1_macro": 0.9575,
+      "train_time_sec": 25.43,
+      "inference_time_sec": 0.0118,
+      "inference_throughput_tweets_per_sec": 3148559.3
+    },
+    {
+      "model_name": "Linear SVM (TF-IDF)",
+      "accuracy_pct": 97.21,
+      "f1_macro": 0.9651,
+      "train_time_sec": 26.49,
+      "inference_time_sec": 0.0098,
+      "inference_throughput_tweets_per_sec": 3791122.4
+    },
+    {
+      "model_name": "BiLSTM (PyTorch)",
+      "accuracy_pct": 98.88,
+      "f1_macro": 0.9858,
+      "train_time_sec": 1295.23,
+      "inference_time_sec": 13.9543,
+      "inference_throughput_tweets_per_sec": 2662.5
+    }
+  ]
+}
