@@ -36,7 +36,8 @@ Dari `416.809` tweet mentah, pembersihan dan resolusi konflik label menghasilkan
 │   ├── 04_modeling_comparison.ipynb
 │   └── 05_interpretation_error_analysis.ipynb
 ├── paper/
-│   └── paper_sinta3_klasifikasi_emosi_twitter.md  # Tahap 6: Draft paper format Sinta 3
+│   ├── paper_jiup_unpam_sinta3.docx              # Draft paper siap submit (.docx) format JIUP UNPAM Sinta 3
+│   └── paper_sinta3_klasifikasi_emosi_twitter.md # Draft paper format Markdown
 ├── reports/
 │   ├── figures/
 │   │   ├── static/                         # 8 grafik resolusi tinggi 300 DPI (PNG)
@@ -74,6 +75,6 @@ python src/05_interpretation_error_analysis.py
 ```
 
 ## Checklist Pengumpulan UAS (LMS)
-- [x] Artikel ilmiah format Sinta 3: `paper/paper_sinta3_klasifikasi_emosi_twitter.md` (siap disalin ke template Word/LaTeX jurnal Sinta 3 pilihan).
+- [x] Artikel ilmiah format JIUP UNPAM (Sinta 3): `paper/paper_jiup_unpam_sinta3.docx` (siap dibuka di Microsoft Word & disubmit ke OJS JIUP / LMS).
 - [x] Lampiran script program & notebook lengkap: `src/*.py` dan `notebooks/*.ipynb`.
 - [x] Visualisasi informatif & interaktif: `reports/figures/static/*.png` dan `reports/figures/interactive/*.html`.
