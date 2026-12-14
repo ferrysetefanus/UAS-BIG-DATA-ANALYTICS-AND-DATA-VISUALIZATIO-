@@ -1,0 +1,73 @@
+{
+  "dataset_id": "dair-ai/emotion",
+  "dataset_config": "unsplit",
+  "source_url": "https://huggingface.co/datasets/dair-ai/emotion",
+  "paper_reference": "Saravia, E., Liu, H.-C. T., Huang, Y.-H., Wu, J., & Chen, Y.-S. (2018). CARER: Contextualized Affect Representations for Emotion Recognition. Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), 3687-3697. DOI: 10.18653/v1/D18-1404",
+  "dimensions": {
+    "rows": 416809,
+    "columns": 2
+  },
+  "memory_usage_mb": 44.93,
+  "dtypes": {
+    "text": "str",
+    "label": "int64"
+  },
+  "missing_values": {
+    "text": 0,
+    "label": 0
+  },
+  "empty_or_whitespace_texts": 0,
+  "duplicates": {
+    "exact_row_duplicates": 686,
+    "duplicate_texts": 22987,
+    "conflicting_label_texts": 22295
+  },
+  "text_length_summary": {
+    "char_min": 2,
+    "char_median": 86.0,
+    "char_mean": 97.03,
+    "char_max": 830,
+    "word_min": 1,
+    "word_median": 17.0,
+    "word_mean": 19.21,
+    "word_max": 178
+  },
+  "class_distribution": [
+    {
+      "label_id": 0,
+      "label_name": "sadness",
+      "count": 121187,
+      "percentage": 29.0749
+    },
+    {
+      "label_id": 1,
+      "label_name": "joy",
+      "count": 141067,
+      "percentage": 33.8445
+    },
+    {
+      "label_id": 2,
+      "label_name": "love",
+      "count": 34554,
+      "percentage": 8.2901
+    },
+    {
+      "label_id": 3,
+      "label_name": "anger",
+      "count": 57317,
+      "percentage": 13.7514
+    },
+    {
+      "label_id": 4,
+      "label_name": "fear",
+      "count": 47712,
+      "percentage": 11.447
+    },
+    {
+      "label_id": 5,
+      "label_name": "surprise",
+      "count": 14972,
+      "percentage": 3.5921
+    }
+  ]
+}
