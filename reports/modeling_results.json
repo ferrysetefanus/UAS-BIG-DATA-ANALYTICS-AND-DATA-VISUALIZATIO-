@@ -1,0 +1,231 @@
+{
+  "models": [
+    {
+      "accuracy": 0.9664,
+      "precision_macro": 0.9441,
+      "recall_macro": 0.9724,
+      "f1_macro": 0.9575,
+      "f1_weighted": 0.9666,
+      "per_class_f1": {
+        "sadness": 0.972,
+        "joy": 0.9742,
+        "love": 0.9493,
+        "anger": 0.9591,
+        "fear": 0.9541,
+        "surprise": 0.9366
+      },
+      "confusion_matrix": [
+        [
+          11164,
+          115,
+          72,
+          138,
+          89,
+          27
+        ],
+        [
+          126,
+          12463,
+          119,
+          86,
+          99,
+          43
+        ],
+        [
+          5,
+          10,
+          2405,
+          9,
+          4,
+          5
+        ],
+        [
+          47,
+          41,
+          22,
+          5079,
+          39,
+          5
+        ],
+        [
+          24,
+          20,
+          8,
+          43,
+          3827,
+          36
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          6,
+          968
+        ]
+      ],
+      "model_name": "Logistic Regression (TF-IDF)",
+      "best_params": {
+        "C": 2.0,
+        "class_weight": "balanced"
+      },
+      "val_f1_macro": 0.9589,
+      "train_time_sec": 25.43,
+      "total_tuning_time_sec": 97.2,
+      "inference_time_sec": 0.0118
+    },
+    {
+      "accuracy": 0.9721,
+      "precision_macro": 0.9593,
+      "recall_macro": 0.9711,
+      "f1_macro": 0.9651,
+      "f1_weighted": 0.9722,
+      "per_class_f1": {
+        "sadness": 0.977,
+        "joy": 0.9777,
+        "love": 0.9616,
+        "anger": 0.965,
+        "fear": 0.9623,
+        "surprise": 0.9467
+      },
+      "confusion_matrix": [
+        [
+          11308,
+          99,
+          28,
+          97,
+          56,
+          17
+        ],
+        [
+          132,
+          12571,
+          78,
+          63,
+          65,
+          27
+        ],
+        [
+          15,
+          27,
+          2377,
+          12,
+          4,
+          3
+        ],
+        [
+          55,
+          48,
+          13,
+          5079,
+          35,
+          3
+        ],
+        [
+          30,
+          27,
+          6,
+          38,
+          3833,
+          24
+        ],
+        [
+          3,
+          7,
+          4,
+          4,
+          15,
+          950
+        ]
+      ],
+      "model_name": "Linear SVM (TF-IDF)",
+      "best_params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "val_f1_macro": 0.9682,
+      "train_time_sec": 26.49,
+      "total_tuning_time_sec": 98.71,
+      "inference_time_sec": 0.0098
+    },
+    {
+      "accuracy": 0.9888,
+      "precision_macro": 0.982,
+      "recall_macro": 0.9897,
+      "f1_macro": 0.9858,
+      "f1_weighted": 0.9888,
+      "per_class_f1": {
+        "sadness": 0.9922,
+        "joy": 0.9934,
+        "love": 0.9925,
+        "anger": 0.9754,
+        "fear": 0.9822,
+        "surprise": 0.979
+      },
+      "confusion_matrix": [
+        [
+          11484,
+          13,
+          11,
+          80,
+          12,
+          5
+        ],
+        [
+          21,
+          12798,
+          16,
+          81,
+          15,
+          5
+        ],
+        [
+          0,
+          0,
+          2438,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          15,
+          5,
+          5185,
+          5,
+          1
+        ],
+        [
+          17,
+          5,
+          4,
+          52,
+          3854,
+          26
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          4,
+          978
+        ]
+      ],
+      "model_name": "BiLSTM (PyTorch)",
+      "best_params": {
+        "vocab_size": 19212,
+        "max_len": 64,
+        "embed_dim": 64,
+        "hidden_dim": 64,
+        "epochs": 4,
+        "batch_size": 512,
+        "device": "cpu"
+      },
+      "val_f1_macro": 0.9861,
+      "train_time_sec": 1295.23,
+      "total_tuning_time_sec": 1295.23,
+      "inference_time_sec": 13.9543
+    }
+  ]
+}
